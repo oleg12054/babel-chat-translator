@@ -1,0 +1,23 @@
+name: Babel
+version: '${version}'
+main: dev.babel.BabelPlugin
+api-version: '1.21'
+description: Каждый читает чат на своём языке.
+commands:
+  lang:
+    description: Какой язык считать твоим.
+    usage: |-
+      /lang            - какой язык у тебя сейчас и откуда он взялся
+      /lang ru|uk|en   - читать чат на этом языке, что бы ни говорил клиент
+      /lang auto       - обратно к языку клиента
+      /lang off        - ничего мне не переводить
+      /lang reload     - оператор: перечитать config.yml
+    aliases: [babel]
+    permission: babel.use
+permissions:
+  babel.use:
+    # Не op-only: Bukkit прячет команду от того, у кого нет права, и игрок видит
+    # «Unknown command» вместо отказа — читается как сломанный плагин.
+    default: true
+  babel.admin:
+    default: op

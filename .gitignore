@@ -1,0 +1,12 @@
+# Сборка
+build/
+.gradle/
+
+# Среды
+.idea/
+*.iml
+.vscode/
+
+# Локальные ключи движков: config.yml в репозитории — это шаблон из
+# src/main/resources, а рабочий лежит на сервере, в plugins/Babel/.
+*.local.yml
